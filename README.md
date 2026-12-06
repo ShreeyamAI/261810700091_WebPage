@@ -4,8 +4,8 @@ A one-page practice site for CodeQuest, an imaginary student event. It introduce
 
 **Student:** Shreeyam Yadav  
 **Registration number:** 261810700091 
-**GitHub:** [ShreeyamAI] 
-**Repository:** [261810700091_WebPage]
+**GitHub:** [ShreeyamAI] (http://github.com/ShreeyamAI)
+**Repository:** [261810700091_WebPage] (https://github.com/ShreeyamAI/261810700091_WebPage)
 
 ## Files
 
